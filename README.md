@@ -1,4 +1,4 @@
-# Vehicle Insurance Analysis
+# Vehicle Insurance Fraud Analysis
 ## This project provide an analysis into fraudulent claims in XYZ insurance company
 
 
@@ -22,9 +22,7 @@ The data was downloaded from Kaggle
 
 
 ## Tools
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) for data cleaning
-
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black) for creating visuals and report
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 
 ## Objective
