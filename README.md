@@ -46,20 +46,10 @@ The objective of this report was to analyse fraudulent claims and uncover hidden
 
 
 ## Recommendations
--  Route Collision and All Perils claims through deeper review and keep Liability claims on a faster, lighter process
--  <img width="682" height="32" alt="image" src="https://github.com/user-attachments/assets/d99ec7d2-e993-4aea-9bcf-9f4944ca8c8c" />
-
+- Route Collision and All Perils claims through deeper review and keep Liability claims on a faster, lighter process
 - Introduce stricter valuation and condition checks for older vehicles, where claim values are harder to verify
-- <img width="652" height="32" alt="image" src="https://github.com/user-attachments/assets/27e22523-9dc0-4cb4-aee8-02e045ab3325" />
-
-- Put these brands on a regular watch list, and set up brand-level reports to catch unusual claim patterns early.
-- <img width="665" height="32" alt="image" src="https://github.com/user-attachments/assets/c9a81b02-dc74-4273-8a18-283f8c7aae7f" />
-
+- Put the top 7 most claim vehicle on a regular watch list, and set up brand-level reports to catch unusual claim patterns early.
 - Request a police report, or documented evidence of why none exists, before settling Collision and All Perils claims above a set value.
-
-<img width="802" height="32" alt="image" src="https://github.com/user-attachments/assets/cb25e49a-d9e4-4cec-8bfd-410d060cfd7f" />
-
-- Provide additional fraud detection training for internal agents and randomly check their decisions.
 
 
 ## Data Limitation
